@@ -1,0 +1,53 @@
+﻿#region Part02 Assignment02
+//namespace Assignment_OOP_02.Cinema
+//{
+//    internal class Cinema
+//    {
+//        private Ticket[] tickets = new Ticket[20];
+
+//        public Ticket this[int index] 
+//        {
+//            get 
+//            {
+//                if (index >= 0 && index < tickets.Length)
+//                    return tickets[index];
+//                return null;
+//            }
+//            set 
+//            {
+//                if (index >= 0 && index < tickets.Length)
+//                    tickets[index] = value;
+//            }
+//        }
+
+//        public Ticket this[string movieName]
+//        {
+//            get 
+//            {
+//                foreach (Ticket ticket in tickets) 
+//                {
+//                    if (ticket != null && ticket.MovieName.ToLower() == movieName.ToLower()) 
+//                    {
+//                        return ticket;
+//                    }
+//                }
+//                return null;
+//            }
+//        }
+
+//        public bool AddTicket(Ticket t) 
+//        {
+//            for (int i = 0; i < tickets.Length; i++) 
+//            {
+//                if (tickets[i] == null) 
+//                {
+//                    tickets[i] = t;
+//                    return true;
+//                }
+//            }
+//            return false;
+//        }
+//    }
+//}
+
+#endregion
